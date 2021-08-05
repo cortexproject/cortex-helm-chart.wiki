@@ -1,1 +1,0 @@
-The helm chart currently provides
