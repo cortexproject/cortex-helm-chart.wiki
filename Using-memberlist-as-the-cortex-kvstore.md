@@ -1,7 +1,7 @@
 # Dedicated memberlist service
-If you want to use hashicorp's memberlist as the kvstore, all you have to do is this.
-The helm-chart automatically configures the rest
-
+From version 0.5.0 onwards the cortex-helm-chart automatically creates a memberlist headless service.
+To use it, simply configure this in your cortex config.
+ 
 ```yaml
 # values.yml
 config:
